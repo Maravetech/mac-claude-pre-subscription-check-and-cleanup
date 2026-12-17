@@ -8,6 +8,10 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: skill-ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   offline-checks:
     name: ${{ matrix.os }} / Python ${{ matrix.python }}
@@ -15,7 +19,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - os: ubuntu-latest
+          - os: ubuntu-22.04
             python: "3.9"
           - os: ubuntu-latest
             python: "3.13"
