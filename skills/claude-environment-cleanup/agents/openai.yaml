@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude 订阅前环境清理"
+  short_description: "Inspect Claude caches and sessions on macOS before cleanup"
+  default_prompt: "Use $claude-environment-cleanup to inspect this Mac's Claude caches and saved logins, identify protected sessions, and report the proposed cleanup scope before deleting anything."
