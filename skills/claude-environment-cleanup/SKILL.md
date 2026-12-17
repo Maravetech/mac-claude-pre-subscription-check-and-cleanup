@@ -3,10 +3,10 @@ name: claude-environment-cleanup
 description: Inspect and clean local Claude caches, browser sessions, and saved credentials on macOS while preserving projects, chats, API configurations, and protected paid sessions. Use for Claude environment cleanup or old-login removal. Begin with read-only inventory when the scope is unclear.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
-# Claude 订阅前环境清理
+# Mac订阅Claude前环境检查和清理
 
 面向人的入口在第一层，Agent 的执行规则在第二、三层。遇到具体对象时再读第四层的参考文件。使用用户的语言汇报。
 

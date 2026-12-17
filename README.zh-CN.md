@@ -1,4 +1,4 @@
-# Claude 订阅前环境清理
+# Mac订阅Claude前环境检查和清理
 
 [English](README.md) · [SKILL 正文](skills/claude-environment-cleanup/SKILL.md) · [完整 Agent 任务](skills/claude-environment-cleanup/references/agent-prompt.zh-CN.md)
 
@@ -9,7 +9,7 @@
 把以下内容发给能够访问目标 Mac 的 Agent。
 
 ```text
-请从 https://github.com/Maravetech/claude-environment-cleanup-skill
+请从 https://github.com/Maravetech/mac-claude-pre-subscription-check-and-cleanup
 安装 skills/claude-environment-cleanup 目录中的技能，并阅读 SKILL.md。
 先只读检查本机 Claude 缓存、浏览器资料和保存的登录，标出应保护的付费会话。
 向我说明能清什么、会影响什么、还有什么没检查，先不要删除。

@@ -1,4 +1,6 @@
-# Claude Environment Cleanup Skill
+# Mac订阅Claude前环境检查和清理
+
+Mac environment checks and cleanup before subscribing to Claude.
 
 [简体中文](README.zh-CN.md) · [Agent instructions](skills/claude-environment-cleanup/SKILL.md) · [Copy-ready task](skills/claude-environment-cleanup/references/agent-prompt.zh-CN.md)
 
@@ -12,7 +14,7 @@ Send this repository URL to an agent with access to the target Mac and ask it to
 
 ```text
 Install the claude-environment-cleanup skill from
-https://github.com/Maravetech/claude-environment-cleanup-skill
+https://github.com/Maravetech/mac-claude-pre-subscription-check-and-cleanup
 using the skills/claude-environment-cleanup directory.
 Read SKILL.md, inspect this Mac's Claude environment without deleting anything,
 identify protected paid sessions, and report the proposed cleanup scope.
@@ -28,8 +30,8 @@ Requires macOS for real cleanup, Python 3.9+ for helpers, and an agent with loca
 Clone the repository, then copy the **skill directory**, including its scripts and references, into your agent's skill location. For current Codex user-scope discovery, use the following commands. The guarded copy refuses to overwrite an existing installation.
 
 ```bash
-git clone https://github.com/Maravetech/claude-environment-cleanup-skill.git
-cd claude-environment-cleanup-skill
+git clone https://github.com/Maravetech/mac-claude-pre-subscription-check-and-cleanup.git
+cd mac-claude-pre-subscription-check-and-cleanup
 mkdir -p "$HOME/.agents/skills"
 if [ -e "$HOME/.agents/skills/claude-environment-cleanup" ] || [ -L "$HOME/.agents/skills/claude-environment-cleanup" ]; then
   printf '%s\n' 'Skill already exists. Inspect it before updating.'
